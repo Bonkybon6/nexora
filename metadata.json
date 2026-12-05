@@ -1,0 +1,6 @@
+{
+  "name": "SHIELDLY — AI Cyber Incident Response Companion",
+  "description": "Detect. Defend. Recover. Stay Shielded. An AI-powered cyber incident response companion with dynamic risk scoring, tailored action checklists, URL and message analysis, evidence timelines, and PDF incident reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
